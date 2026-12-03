@@ -1,0 +1,19 @@
+Section,Item,Qty,Unit price (USD),Line total (USD),Link,Notes
+Power path,"Pololu ideal diode, 4–60 V, 20 A (#5388)",2,6.49,12.98,https://www.pololu.com/product/5388,One per pack; feeds the main bus and blocks reverse current
+Power path,Pololu Big Pushbutton Power Switch HP (#2813),2,8.95,17.9,https://www.pololu.com/product/2813,"Charge-path switch per pack, VIN on pack side; MCU drives ON/OFF"
+Power path,"Inline ATO/ATC fuse holder, 16 AWG",2,2.19,4.38,https://www.parts-express.com/In-line-ATO-ATC-Fuse-Holder-16-AWG-070-670,"One per pack, at the pack"
+Power path,10 A ATC blade fuses (pack),1,5.0,5.0,,Any auto parts store
+Power path,"XT60 pigtail, 14 AWG",4,1.75,7.0,https://racedayquads.com/products/xt60-pigtail-14awg-4-choose-your-version,"2 pack connections, 2 charge ports"
+Power path,"Pololu 5 V, 600 mA buck D36V6F5 (#3792)",1,5.95,5.95,https://www.pololu.com/product/3792,"BMS logic power, before the main switch"
+Measurement,Adafruit INA260 (#4226),2,9.95,19.9,https://www.adafruit.com/product/4226,"Pack V/I per pack (0x40, 0x41)"
+Measurement,Adafruit ADS1115 (#1085),2,14.95,29.9,https://www.adafruit.com/product/1085,"Cell voltages per pack (0x48, 0x49)"
+Measurement,1% resistor kit (cell-tap dividers),1,8.0,8.0,,Estimate
+Measurement,JST-XH 4S balance extension lead,2,5.0,10.0,,"Estimate; one per pack, taps spliced mid-lead"
+Measurement,Adafruit 10K NTC thermistor (#372),2,4.75,9.5,https://www.adafruit.com/product/372,One taped to each pack
+Controller & display,NUCLEO-F401RE,1,0,0,https://www.st.com/en/evaluation-tools/nucleo-f401re.html,On hand
+Controller & display,MCP2515 + TJA1050 CAN module (8 MHz),1,0,0,,On hand; 500 kbit/s max
+Controller & display,Adafruit 4-ch level shifter BSS138 (#757),1,3.95,3.95,https://www.adafruit.com/product/757,3.3 V Nucleo SPI ↔ 5 V MCP2515
+Controller & display,"Adafruit 0.96"" 128x64 OLED (#326)",1,17.5,17.5,https://www.adafruit.com/product/326,Battery % display
+Charging,ToolkitRC Q4AC charger,1,79.99,79.99,https://motionrc.com/products/toolkitrc-q4ac-200w-4-cell-4s-quad-port-lipo-ac-dc-battery-charger-tk12000,4 independent 1–4S channels
+Final PCB (later),TI BQ76920 AFE,2,,,https://www.ti.com/product/BQ76920,Replaces INA260 + ADS1115 on the KiCad board
+,"Prototype total (excl. final PCB, packs on hand)",,,231.95,,
